@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Form</title>
+</head>
+<body>
+    <h1>User Form</h1>
+    <form method="POST">
+        {{ form.hidden_tag() }}
+        <p>{{ form.name.label }} {{ form.name(size=32) }}</p>
+        <p>{{ form.email.label }} {{ form.email(size=32) }}</p>
+        <p>{{ form.message.label }} {{ form.message(rows=4, cols=40) }}</p>
+        <p>{{ form.gender.label }} {{ form.gender() }}</p>
+        <p>{{ form.country.label }} {{ form.country() }}</p>
+        <p>{{ form.terms.label }} {{ form.terms() }}</p>
+        <p>{{ form.password.label }} {{ form.password(size=32) }}</p>
+        <p>{{ form.confirm_password.label }} {{ form.confirm_password(size=32) }}</p>
+        <p>{{ form.date_of_birth.label }} {{ form.date_of_birth() }}</p>
+        <p>{{ form.age.label }} {{ form.age() }}</p>
+        <p><button type="submit">Submit</button></p>
+    </form>
+</body>
+</html>
